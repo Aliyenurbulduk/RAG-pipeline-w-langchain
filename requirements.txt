@@ -1,0 +1,16 @@
+# LangChain - Temel çerçeve
+langchain
+langchain-community
+langchain-openai
+
+# PDF okuma
+pypdf
+
+# Vektör veritabanı
+chromadb
+
+# Embedding modeli için
+openai
+
+# Ortam değişkenleri
+python-dotenv
